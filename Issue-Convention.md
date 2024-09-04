@@ -37,3 +37,5 @@
 ### 5. **`Projects`**: 현재 프로젝트로 지정
 ### 6. **`이슈 생성 예시`**
 <img src="https://github.com/user-attachments/assets/3e5bb046-22c9-4f85-b90e-02772565966f" width="600" height="600"/>
+
+<br/>
