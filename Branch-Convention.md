@@ -4,7 +4,7 @@
 <br/>
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/ded5f21d-4245-4309-ae7c-c43866345a4c" width="350" height="300")
+<img src="https://github.com/user-attachments/assets/ded5f21d-4245-4309-ae7c-c43866345a4c" width="350" height="300">
 </p>
 
 <br/>
@@ -32,7 +32,7 @@ GitHub Flow 전략에 develop 브랜치를 더해 **`main`, `develop`, `feat` �
 
 ### ✅ 팀원 모두의 승인을 받아야 PR merge 가능하도록 설정
 <p align="center">
-<img src="https://github.com/user-attachments/assets/2baad54c-ec42-448d-bafa-b82db94240bd")
+<img src="https://github.com/user-attachments/assets/2baad54c-ec42-448d-bafa-b82db94240bd">
 </p>
 
 <br/>
