@@ -103,6 +103,6 @@ Ref: #456, #789
 ```
 
 ![Commit Example (1)](https://github.com/user-attachments/assets/ee5d357e-e973-49a4-9c43-d3fb00bef730)
-![Commit Example (2)](https://github.com/user-attachments/assets/13287ea9-9f0c-4687-b344-b0e78f15625f)
+<img src="https://github.com/user-attachments/assets/13287ea9-9f0c-4687-b344-b0e78f15625f" width="300" height="100"/>
 
 <br/>
