@@ -8,10 +8,10 @@
     <details>
         <summary> ✒️ Meeting Log</summary>
         <ul>
-            <li><a href=""> [Week 1] 240725</a></li>
-            <li><a href=""> [Week 2] 240801</a></li>
-            <li><a href=""> [Week 3] 240809</a></li>
-            <li><a href=""> [Week 6] 240830</a></li> 
+            <li><a href="">[Week 1] 240725</a></li>
+            <li><a href="">[Week 2] 240801</a></li>
+            <li><a href="">[Week 3] 240809</a></li>
+            <li><a href="">[Week 6] 240830</a></li> 
         </ul>
     </details>
 <h1> 📖 Ground Rule </h1>
