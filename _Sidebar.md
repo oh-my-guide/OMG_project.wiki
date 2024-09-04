@@ -12,10 +12,10 @@
     </ul>
 <h1> 📖 Ground Rule </h1>
     <ul>
-        <li><a href="https://">Team Rule</a></li>
-        <li><a href="https://">Coding Convention</a></li>
-        <li><a href="https://">Branch Convention</a></li>
-        <li><a href="https://">Commit Convention</a></li>
-        <li><a href="https://">Issue Convention</a></li>
-        <li><a href="https://">PR Convention</a></li>
+        <li><a href="https://github.com/oh-my-guide/OMG_project/wiki/Team-Rule">Team Rule</a></li>
+        <li><a href="https://github.com/oh-my-guide/OMG_project/wiki/Coding-Convention">Coding Convention</a></li>
+        <li><a href="https://github.com/oh-my-guide/OMG_project/wiki/Branch-Convention">Branch Convention</a></li>
+        <li><a href="https://github.com/oh-my-guide/OMG_project/wiki/Commit-Convention">Commit Convention</a></li>
+        <li><a href="https://github.com/oh-my-guide/OMG_project/wiki/Issue-Convention">Issue Convention</a></li>
+        <li><a href="https://github.com/oh-my-guide/OMG_project/wiki/PR-Convention">PR Convention</a></li>
     </ul>
