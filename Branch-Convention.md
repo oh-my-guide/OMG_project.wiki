@@ -2,13 +2,11 @@
 
 ## 🌵 GitHub Flow + develop branch
 <br/>
-<br/>
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/ded5f21d-4245-4309-ae7c-c43866345a4c" width="350" height="300")
 </p>
 
-<br/>
 <br/>
 
 GitHub Flow 전략에 develop 브랜치를 더해 **`main`, `develop`, `feat` 총 세 종류의 브랜치를 사용**한다.
@@ -29,7 +27,6 @@ GitHub Flow 전략에 develop 브랜치를 더해 **`main`, `develop`, `feat` �
   - 기능 개발이 완료되면 develop 브랜치에 merge 한다.
 
 <br/>
-<br/>
 
 # 📌 브랜치 보호 규칙
 
@@ -38,5 +35,4 @@ GitHub Flow 전략에 develop 브랜치를 더해 **`main`, `develop`, `feat` �
 <img src="https://github.com/user-attachments/assets/2baad54c-ec42-448d-bafa-b82db94240bd")
 </p>
 
-<br/>
 <br/>
