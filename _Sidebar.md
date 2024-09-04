@@ -7,7 +7,7 @@
 <h1> 📒 Document </h1>
     <ul>
         <li><a href="https://"> Meeting Log</a></li>
-        <li><a href="https://"></a></li>
+        <li><a href="https://github.com/oh-my-guide/OMG_project/wiki/test">test</a></li>
         <li><a href="https://"></a></li>
     </ul>
 <h1> 📖 Ground Rule </h1>
