@@ -1,4 +1,4 @@
-<h1>Overview</h1>
+<h1> 🔍 Overview</h1>
     <ul>
         <li>🛠️ <a href="https://github.com/oh-my-guide/OMG_project/wiki/Tech-Stack">Tech Stack</a></li>
         <li>⚙️️ <a href="https://github.com/oh-my-guide/OMG_project/wiki/Architecture-Diagram">Architecture Diagram</a></li>
